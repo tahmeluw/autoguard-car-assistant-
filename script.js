@@ -1,8 +1,8 @@
 // ==========================================
 // 1. SUPABASE CLIENT INITIALIZATION
 // ==========================================
-const SUPABASE_URL = 'https://msyzuknuqggaokgqegps.supabase.co';
-const SUPABASE_ANON_KEY = 'sb_secret_DfiWEG0mRaYplGwz9lp38A_wpz8GqRA';
+const SUPABASE_URL = 'https://tcfaaoafipwohhbenlxl.supabase.co';
+const SUPABASE_ANON_KEY = 'sb_secret_1tiYF1jLZNJje5Kp82tzQA_UoXTMtSV'
 const db = supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
 
 // ==========================================
